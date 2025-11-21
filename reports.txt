@@ -1,0 +1,24 @@
+
+
+IV. Submission Requirements
+	1. Upload your work to your GitHub account and set its name to Laboratory 7.
+	2. Provide a text file (lab_report.txt) that includes:
+		○ The complete URL path for the POST endpoint.
+		○ The complete URL path and expected status code for a non-existent item in the GET by ID request.
+		○ A screenshot of your REST client (e.g., Postman, Insomnia) showing a successful POST request that resulted in a 201 Created status code.
+
+
+	-----POST Endpoint URL: http://localhost:8080/api/products
+
+	-----GET by ID for non-existent item: http://localhost:8080/api/products/999 -  Status: 404 Not Found Because we just limit the data into 4
+
+	-----POST Request Example:
+		URL: http://localhost:8080/api/products
+		Method: POST
+		Body: {
+    			"name": "Tablet",
+    			"price": 299.99
+		}
+		 Response: 201 Created
+
+
